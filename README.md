@@ -35,19 +35,16 @@ AI-powered oto.ini tool for Japanese and Korean UTAU voicebanks.
 
 | 파일 | 대상 |
 |---|---|
-| `Otomata-x.x.x-Setup-GPU.exe` + `-GPU-1.bin` | **NVIDIA GPU** 사용자 (CUDA 가속, 약 1.4 GB) |
-| `Otomata-x.x.x-Setup-CPU.exe` | GPU가 없거나 NVIDIA가 아닌 경우 (약 145 MB) |
+| `Otomata-x.x.x-Setup-GPU.exe` | **그래픽카드가 있는 PC** — NVIDIA · AMD · Intel, DirectX 12 (약 145 MB) |
+| `Otomata-x.x.x-Setup-CPU.exe` | 그 밖의 PC (약 135 MB) |
 
-어느 것을 받을지 모르겠다면 → **CPU 판**을 받으세요. 결과는 같고 GPU 판은 속도만 빠릅니다.
-
-> **GPU 판 설치:** 용량 제한 때문에 파일이 2개로 나뉘어 있습니다. **두 파일을 모두 같은 폴더에 받은 뒤** `Setup-GPU.exe`를 실행하세요.
->
-> *GPU edition: download **both files** into the same folder, then run `Setup-GPU.exe`.*
+어느 것을 받을지 모르겠다면 → **CPU 판**을 받으세요. 결과는 같고 GPU 판은 속도만 빠릅니다. GPU 판은 그래픽카드로 시작하지 못하면 자동으로 CPU 로 실행합니다.
+*GPU edition: for PCs with a DirectX 12 graphics card (NVIDIA, AMD or Intel). CPU edition: any PC — choose this if unsure. Results are the same; the GPU edition is only faster, and it runs on the CPU automatically if the graphics card cannot be started.*
 
 설치한 뒤에는 앱이 새 버전을 알려 주고, 바뀐 파일만 받아 업데이트합니다.
 *After installation the app checks for updates and installs them for you.*
 
-**파일이 큰 이유:** 설치 뒤 아무것도 더 내려받지 않도록 AI 모델과 실행 구성 요소(ONNX Runtime, Python 런타임, Qt)를 모두 넣었습니다. GPU 판은 CUDA · cuDNN 라이브러리까지 넣어 CUDA 를 따로 설치할 필요가 없습니다.
+**파일이 큰 이유:** 설치 뒤 아무것도 더 내려받지 않도록 AI 모델과 실행 구성 요소(ONNX Runtime, Python 런타임, Qt)를 모두 넣었습니다. GPU 판도 CUDA 같은 것을 따로 설치할 필요가 없습니다.
 
 ### ⚠ 'Windows의 PC 보호' 창이 뜨는 경우
 
@@ -65,7 +62,7 @@ AI-powered oto.ini tool for Japanese and Korean UTAU voicebanks.
 ## 사용 환경 / Requirements
 
 - Windows 10 / 11 (64-bit)
-- GPU 판: NVIDIA 그래픽카드 + CUDA 12 지원 드라이버
+- GPU 판: DirectX 12 그래픽카드(NVIDIA · AMD · Intel) / *GPU edition: DirectX 12 graphics card (NVIDIA, AMD or Intel)*
 
 ## 주요 기능 / Features
 
