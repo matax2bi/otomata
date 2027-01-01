@@ -8,7 +8,7 @@ UTAU 음원의 **원음설정(oto.ini)을 AI 로 자동 배치**하는 Windows �
 AI-powered oto.ini tool for Japanese and Korean UTAU voicebanks.
 *(English below is machine-translated from Korean.)*
 
-**홈페이지 · 구매: [otomata.app](https://otomata.app)** · 소식: [@otomata_lab](https://x.com/otomata_lab)
+**홈페이지: [otomata.app](https://otomata.app)** · 소식: [@otomata_lab](https://x.com/otomata_lab)
 
 <p align="center">
   <img src="assets/screenshot.png" alt="Otomata 스크린샷 — 스펙트로그램 위에서 원음설정 경계를 확인·편집" width="900">
@@ -16,14 +16,18 @@ AI-powered oto.ini tool for Japanese and Korean UTAU voicebanks.
 
 ## 가격 / Pricing
 
+> **라이선스 판매 일시 중지:** 판매 사이트를 옮기기 위해 라이선스 판매를 당분간 중지합니다. 이미 구매했거나 받은 라이선스는 그대로 쓸 수 있고, 업데이트도 계속 받을 수 있습니다. 판매를 다시 시작하면 [otomata.app](https://otomata.app)과 [@otomata_lab](https://x.com/otomata_lab)에서 알려 드리겠습니다.
+>
+> ***License sales are paused** while we move to a new store. Licenses you already have keep working, and you will keep getting updates. We will announce it on [otomata.app](https://otomata.app/?lang=en) and [@otomata_lab](https://x.com/otomata_lab) when sales resume.*
+
 프로그램은 **무료**입니다. 음원 불러오기 · 보기 · 재생 · 직접 편집 · oto.ini 내보내기 · LAB 편집은 키 없이 됩니다.
 **라이선스 키**가 있으면 AI 자동 원음설정이 열립니다.
 
-- **₩30,000** — 1회 구매, 구독 아님
+- **₩30,000** — 1회 구매, 구독 아님 (지금은 판매 일시 중지)
 - 키 하나로 PC 3대 · 업데이트 평생 무료 · 만든 원음설정과 음원은 상업적 이용 자유
-- 구매 · 환불 규정: [otomata.app](https://otomata.app) · [이용약관](https://otomata.app/terms.html)
+- 환불 규정: [이용약관](https://otomata.app/terms.html)
 
-*The app is free. A license key (₩30,000, one-time purchase) unlocks AI Auto Otoing — up to 3 PCs, free updates for life. Buy at [otomata.app](https://otomata.app/?lang=en).*
+*The app is free. A license key (₩30,000, one-time purchase) unlocks AI Auto Otoing — up to 3 PCs, free updates for life. Licenses are not on sale right now.*
 
 ## 다운로드 / Download
 
@@ -52,7 +56,7 @@ AI-powered oto.ini tool for Japanese and Korean UTAU voicebanks.
 
 ## 키 등록 / Activating your key
 
-1. 결제하면 라이선스 키가 메일로 옵니다.
+1. 구매할 때 메일로 받은 라이선스 키를 준비합니다.
 2. 앱의 **도움말 → 라이선스… → 키 입력…** 에 붙여 넣습니다(처음 한 번 인터넷 연결 필요, 이후 오프라인 사용).
 3. 다른 PC 로 옮길 때는 같은 창에서 이 PC 를 해제하세요.
 
